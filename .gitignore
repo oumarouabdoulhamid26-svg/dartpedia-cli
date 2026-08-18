@@ -1,0 +1,10 @@
+.dart_tool/
+build/
+pubspec.lock
+*.log
+logs/
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
